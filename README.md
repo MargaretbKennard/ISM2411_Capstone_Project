@@ -4,3 +4,13 @@
 
 python3 -m venv .venv
    source .venv/bin/activate
+
+
+   
+# AI Disclosure: 
+# I used Claude.ai to assist in creating a walkthrough for this project. It helped guide
+# my process and thought me how to write certain section of code, particularly when creating
+# the graphs. I also submitted my code to the AI for review and feedback to imporove its organization,
+# eliminate repetition, and remove unnecessary information. Additionally, I used Clause.ai
+# to help determine which research question would be most appropriate and meaningful based on the 
+# available dataset.
